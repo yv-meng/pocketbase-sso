@@ -1,0 +1,181 @@
+[zh-cn]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS 认证网关与访问审计入口，集成 pocketbase 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[zh-hk]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS 认证网关与访问审计入口，集成 pocketbase 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[en-us]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[fr-fr]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[de-de]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[it-it]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[es-es]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[hu-hu]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[ja-jp]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS 认证网关与访问审计入口，集成 pocketbase 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[ko-kr]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS 认证网关与访问审计入口，集成 pocketbase 的健康检查与 webhook 事件，在 TOS 桌面内以 iframe 打开，支持应用事件通知与审计追踪。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[pl-pl]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[ru-ru]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[tr-tr]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[pt-pt]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[cs-cz]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[da-dk]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[nl-nl]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[nb-no]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[sv-se]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[el-gr]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[ro-ro]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[th-th]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[vi-vn]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[id-id]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[ar-sa]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"
+
+[he-il]
+name = "PocketBase SSO Gateway"
+auth = "Awa"
+descript = "PocketBase SSO Gateway: TOS-authenticated gateway and access audit portal for pocketbase. Health checks and webhook events, opened as an iframe inside the TOS desktop."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/pocketbase-sso/api/webhook"

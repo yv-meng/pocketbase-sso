@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/pocketbase-sso/bin/gateway_server.py --app pocketbase-sso --adapter pocketbase

@@ -1,0 +1,22 @@
+[Unit]
+Description=PocketBase SSO Gateway
+After=network.target
+
+[Service]
+Type=simple
+User=pocketbase-sso
+Group=pocketbase-sso
+ExecStart=/usr/local/pocketbase-sso/bin/pocketbase-sso
+Environment=DATA_DIR=/usr/local/pocketbase-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/pocketbase-sso/data /usr/local/pocketbase-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
