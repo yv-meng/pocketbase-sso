@@ -156,7 +156,11 @@ def make_handler(state: GatewayState, auth_disabled: bool):
                     payload.setdefault("_source", source)
                 config = state.load_config()
                 expected = str(config.get("webhook_token") or "")
-                if expected and (self.headers.get("X-Webhook-Token") or "") != expected:
+                supplied = (self.headers.get("X-Webhook-Token") or "").strip()
+                if not supplied:
+                    query = parse_qs(urlparse(self.path).query)
+                    supplied = str((query.get("token") or [""])[0]).strip()
+                if expected and supplied != expected:
                     self._send(401, {"error": "invalid_webhook_token"})
                     state.record({"ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "kind": "webhook", "event": "rejected", "summary": "invalid token"})
                     return

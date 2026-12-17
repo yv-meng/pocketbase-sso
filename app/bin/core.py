@@ -146,14 +146,44 @@ def make_handler(state: GatewayState, auth_disabled: bool):
             path = urlparse(self.path).path
             length = int(self.headers.get("Content-Length") or 0)
             raw = self.rfile.read(length) if length else b"{}"
-            if path.endswith("/api/webhook"):
+            if "/api/webhook" in path:
+                source = path.split("/api/webhook", 1)[1].strip("/").split("/")[0] or "generic"
                 try:
                     payload = json.loads(raw or b"{}")
                 except ValueError:
                     payload = {"raw": raw.decode("utf-8", "replace")[:2000]}
+                if isinstance(payload, dict):
+                    payload.setdefault("_source", source)
+                config = state.load_config()
+                expected = str(config.get("webhook_token") or "")
+                supplied = (self.headers.get("X-Webhook-Token") or "").strip()
+                if not supplied:
+                    query = parse_qs(urlparse(self.path).query)
+                    supplied = str((query.get("token") or [""])[0]).strip()
+                if expected and supplied != expected:
+                    self._send(401, {"error": "invalid_webhook_token"})
+                    state.record({"ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "kind": "webhook", "event": "rejected", "summary": "invalid token"})
+                    return
                 event = state.adapter.parse_event(payload)
                 state.record({"ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "kind": "webhook", **event})
-                self._send(200, {"ok": True, "event": event.get("event", "unknown")})
+                forward = getattr(state.adapter, "forward", None)
+                forwarded = None
+                if callable(forward):
+                    try:
+                        forwarded = forward(state, event, payload)
+                    except Exception as exc:  # noqa: BLE001
+                        forwarded = [{"channel": "internal", "ok": False, "error": type(exc).__name__}]
+                    state.record(
+                        {
+                            "ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+                            "kind": "delivery",
+                            "event": event.get("event", "unknown"),
+                            "source": event.get("source", source),
+                            "summary": ", ".join(f"{r.get('channel')}={'ok' if r.get('ok') else 'fail'}" for r in forwarded),
+                            "results": forwarded,
+                        }
+                    )
+                self._send(200, {"ok": True, "event": event.get("event", "unknown"), "forwarded": forwarded})
                 return
             if not self._authorized():
                 self._send(401, {"error": "unauthorized"})
@@ -166,7 +196,7 @@ def make_handler(state: GatewayState, auth_disabled: bool):
                     self._send(400, {"error": "invalid json"})
                     return
                 config = state.load_config()
-                config.update({k: payload[k] for k in ("upstream",) if k in payload})
+                config.update({k: payload[k] for k in ("upstream", "channels", "routes", "webhook_token", "quiet_hours") if k in payload})
                 state.save_config(config)
                 self._send(200, {"ok": True, "config": config})
             else:

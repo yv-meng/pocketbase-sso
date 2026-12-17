@@ -52,6 +52,12 @@
       <button class="secondary" id="probe">立即探测</button>
     </div>
     <div class="card">
+      <h2>通知通道（JSON）</h2>
+      <p class="muted">channels 通道列表与 webhook_token；保存后即时生效。</p>
+      <textarea id="channels" rows="7" style="width:100%;background:#0b1526;color:#e2e8f0;border:1px solid #2a3b5c;border-radius:8px;font-family:monospace;font-size:12px"></textarea>
+      <div class="row"><button id="save-channels">保存通道</button></div>
+    </div>
+    <div class="card">
       <h2>事件与审计</h2>
       <div class="stat" id="audit-count">0</div>
       <p class="muted">访问记录与 pocketbase webhook 事件。</p>
@@ -103,9 +109,23 @@ function renderAudit(records) {
 async function load() {
   const [config, audit] = await Promise.all([api("/api/config"), api("/api/audit?limit=100")]);
   document.getElementById("upstream").value = config.upstream || "";
+  document.getElementById("channels").value = JSON.stringify(
+    { channels: config.channels || [], webhook_token: config.webhook_token || "" },
+    null,
+    2
+  );
   renderAudit(audit);
   document.getElementById("health-badge").textContent = "运行中";
 }
+document.getElementById("save-channels").onclick = async () => {
+  try {
+    const payload = JSON.parse(document.getElementById("channels").value || "{}");
+    await api("/api/config", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+    load();
+  } catch (err) {
+    alert("JSON 无效：" + err.message);
+  }
+};
 document.getElementById("save").onclick = async () => {
   const upstream = document.getElementById("upstream").value.trim();
   await api("/api/config", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ upstream }) });
